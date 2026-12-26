@@ -1,0 +1,22 @@
+# Thư mục cũ giữ cục bộ (không đẩy lên GitHub)
+aes_week2/
+AES_week3/
+AES_week4/
+Bao_cao_tien_do/
+
+# Tệp nháp và tệp tạm cục bộ
+BAO_CAO_CUOI_KY_PBL3_AES_bản mới nhất.docx
+*.m4a
+~$*.docx
+~WRL*.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Tệp phát sinh khi chạy demo.py trong AES_PBL3/
+AES_PBL3/hinh_goc.bmp
+AES_PBL3/hinh_mau_ecb*.bmp
+AES_PBL3/hinh_mau_cbc*.bmp
+AES_PBL3/hinh_mau.bmp.enc
+AES_PBL3/sample_archive*.zip*
